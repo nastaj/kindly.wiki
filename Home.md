@@ -10,6 +10,8 @@ You can add, view, edit, move and delete books. Kindly can also look a book up o
 
 Kindly is a MERN app (MongoDB, Express, React and Node.js), built for the Data Representation module at ATU.
 
+![The shelf page, with book covers, shelf badges and buttons to move, edit and delete each book](images/shelf.png)
+
 ## In this guide
 
 - [Getting Started](Getting-Started): install Kindly and run it on your computer

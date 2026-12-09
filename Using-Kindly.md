@@ -6,6 +6,8 @@ The navigation bar at the top of every page links to **Home**, **Shelf**, **Add 
 
 Home gives you a quick look at your reading.
 
+![The home page, with the number of books on each shelf and the books being read now](images/home.png)
+
 - **Add a book** and **Go to my shelf** take you straight to those pages.
 - **Your shelves** shows how many books are on each shelf.
 - **Reading now** lists the books on your Reading shelf. Click one to open its details page.
@@ -15,6 +17,8 @@ If you have no books yet, Home asks you to add your first one.
 ## Shelf
 
 The Shelf page shows every book you're tracking as a grid of cards, newest first.
+
+![The shelf page, with the shelf tabs, the search box and four book cards](images/shelf.png)
 
 ### Book cards
 
@@ -59,6 +63,8 @@ On a book's details page, click a genre or tag to see every book on your shelf t
 
 Fill in the form and click **Add book**. You go back to the Shelf, where the new book is first.
 
+![The empty add book form, with the Find details button under the title and author](images/add_book.png)
+
 | Field | Notes |
 |---|---|
 | Title and Author | Required |
@@ -96,6 +102,8 @@ Click a book's cover or title on the Shelf, or a book under **Reading now** on H
 - the format, the length and the date you added the book
 - its genres and tags, which you can click to filter the shelf
 
+![The details page for Abaddon's Gate, with its description, format, length, genres and tags](images/book_details.png)
+
 **Edit book** opens the edit form, and **← Back to shelf** takes you back to the Shelf.
 
 ## Edit book
@@ -114,6 +122,8 @@ Use Edit to:
 ## Stats
 
 The Stats page sums up your reading.
+
+![The stats page, with shelf totals, pages read, minutes listened and average rating](images/stats.png)
 
 **Shelves**
 
